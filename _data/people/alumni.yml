@@ -483,3 +483,12 @@
   degree: MS
   advisor: anamarasovic
   graduated_year: 2026
+
+- key: tanyayu
+  first_name: Tanya
+  last_name: Yu
+  website: 
+  email: u0901398@utah.edu
+  degree: BS
+  advisor: viveksrikumar
+  graduated_year: 2026
