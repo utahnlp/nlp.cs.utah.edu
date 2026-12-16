@@ -12,10 +12,12 @@ title: People
             {% make_people who:faculty %}
         </section>
 
-        <section class="col-12 col-lg-6 mb-5">
-            <h2 class="border-bottom pb-2 mb-4">Postdoctoral Researchers</h2>
-            {% make_people who:postdocs degree:Postdoctoral %}
-        </section>
+        {% if site.data.people.postdocs.size > 0 %}
+            <section class="col-12 col-lg-6 mb-5">
+                <h2 class="border-bottom pb-2 mb-4">Postdoctoral Researchers</h2>
+                {% make_people who:postdocs degree:Postdoctoral %}
+            </section>
+        {% endif %}
     </div>
 
     <section class="mb-5">
@@ -23,15 +25,19 @@ title: People
         {% make_people who:doctoral degree:PhD %}
     </section>
 
-    <section class="mb-5">
-        <h2 class="border-bottom pb-2 mb-4">Master's Students</h2>
-        {% make_people who:masters degree:MS %}
-    </section>
+    {% if site.data.people.masters.size > 0 %}
+        <section class="mb-5">
+            <h2 class="border-bottom pb-2 mb-4">Master's Students</h2>
+            {% make_people who:masters degree:MS %}
+        </section>
+    {% endif %}
 
-    <section class="mb-5">
-        <h2 class="border-bottom pb-2 mb-4">Undergraduate Students</h2>
-        {% make_people who:undergraduates %}
-    </section>
+    {% if site.data.people.undergraduates.size > 0 %}
+        <section class="mb-5">
+            <h2 class="border-bottom pb-2 mb-4">Undergraduate Students</h2>
+            {% make_people who:undergraduates %}
+        </section>
+    {% endif %}
 
     <section class="mb-5">
         <h2 class="border-bottom pb-2 mb-4">Former Members</h2>
