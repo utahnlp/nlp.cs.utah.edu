@@ -492,3 +492,12 @@
   degree: BS
   advisor: viveksrikumar
   graduated_year: 2026
+
+- key: xuyennguyen
+  first_name: Xuyen
+  last_name: Nguyen
+  website: 
+  email: u1252970@utah.edu
+  degree: MS
+  advisor: kennethmarino
+  graduated_year: 2026
