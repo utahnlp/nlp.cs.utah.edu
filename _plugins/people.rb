@@ -12,7 +12,7 @@ module Jekyll
 
         def render_current(people_information, site)
             output = []
-            output << '<div class="row g-4">'
+            output << %(<div class="row g-4 people-profile-grid" style="--people-count: #{people_information.length};">)
             people_information.each do |person_information|
                 degree_label = if person_information.degree &&
                     person_information.degree != "Faculty" &&

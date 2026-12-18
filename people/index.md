@@ -3,17 +3,21 @@ layout: default
 title: People
 ---
 
-<div class="container py-4">
+<div class="container py-4 people-page">
     <h1 class="mb-4 display-5 fw-bold">Utah NLP People</h1>
 
-    <div class="row people-split">
-        <section class="col-12 col-lg-6 mb-5">
+    {% assign faculty_count = site.data.people.faculty | size %}
+    {% assign postdoc_count = site.data.people.postdocs | size %}
+    {% assign people_total = faculty_count | plus: postdoc_count %}
+
+    <div class="people-split" style="--people-total: {{ people_total }};">
+        <section style="--people-count: {{ faculty_count }};">
             <h2 class="border-bottom pb-2 mb-4">Faculty</h2>
             {% make_people who:faculty %}
         </section>
 
         {% if site.data.people.postdocs.size > 0 %}
-            <section class="col-12 col-lg-6 mb-5">
+            <section style="--people-count: {{ postdoc_count }};">
                 <h2 class="border-bottom pb-2 mb-4">Postdoctoral Researchers</h2>
                 {% make_people who:postdocs degree:Postdoctoral %}
             </section>
